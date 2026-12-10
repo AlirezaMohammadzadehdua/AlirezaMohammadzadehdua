@@ -17,7 +17,7 @@
 ## $ whoami
 
 ```js
-engineer = {
+me = {
     "name":     "Alireza Mohammadzadeh",
     "role":     "Front-end Developer",
     "languages":["JavaScript", "PHP"],
