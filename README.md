@@ -1,12 +1,12 @@
 ```
 ╔═══════════════════════════════════════════════════════════════╗
 ║                                                               ║
-║       alireza mohammadzadeh  ·  front-end developer           ║
+║                alireza  ·  front-end developer                ║
 ║                                                               ║
 ╚═══════════════════════════════════════════════════════════════╝
 ```
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=58A6FF&width=435&lines=Hi%2C+I'm+Alireza+Mohammadzadeh;Front-end+Developer;React+%C2%B7+TailwindCSS+%C2%B7+PHP)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=58A6FF&width=435&lines=Alireza;Front-end+Developer;Reusable+UI+components;Readability+first;Mobile-first)
 
 * * *
 
