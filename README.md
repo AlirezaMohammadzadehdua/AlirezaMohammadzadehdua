@@ -3,7 +3,7 @@
 ```
 ╔═══════════════════════════════════════════════════════════════╗
 ║                                                               ║
-║         alireza mohammadzadeh  ·  front-end developer         ║
+║         alireza mohammadzadeh  ·  web-developer developer     ║
 ║                                                               ║
 ╚═══════════════════════════════════════════════════════════════╝
 ```
@@ -19,9 +19,8 @@
 ``` js
 me = {
     "name":     "Alireza Mohammadzadeh",
-    "role":     "Front-end Developer",
+    "role":     "Web-Developer",
     "languages":["JavaScript", "PHP"],
-    "speaks":   ["fa_IR", "en_US"],
     "focus":    "React · PHP",
 }
 ```
