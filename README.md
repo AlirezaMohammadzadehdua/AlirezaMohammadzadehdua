@@ -16,14 +16,13 @@
 
 ## $ whoami
 
-```js
+``` js
 me = {
     "name":     "Alireza Mohammadzadeh",
     "role":     "Front-end Developer",
     "languages":["JavaScript", "PHP"],
     "speaks":   ["fa_IR", "en_US"],
-    "contact":  "https://t.me/alireza_clc",
-    "focus":    "React · TailwindCSS · PHP · Node.js",
+    "focus":    "React · PHP",
 }
 ```
 
