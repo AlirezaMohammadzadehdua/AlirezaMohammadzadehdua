@@ -1,12 +1,12 @@
 <div align="center">
 
-```
-╔═══════════════════════════════════════════════════════════════╗
-║                                                               ║
-║         alireza mohammadzadeh  ·  web-developer developer     ║
-║                                                               ║
-╚═══════════════════════════════════════════════════════════════╝
-```
+                                            ```
+                                            ╔═══════════════════════════════════════════════════════════════╗
+                                            ║                                                               ║
+                                            ║         alireza mohammadzadeh  ·  web-developer developer     ║
+                                            ║                                                               ║
+                                            ╚═══════════════════════════════════════════════════════════════╝
+                                            ```
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=58A6FF&width=435&lines=Front-end+Developer;Reusable+UI+components;Readability+first;Mobile-first)
 
