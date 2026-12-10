@@ -1,12 +1,12 @@
 ```
 ╔═══════════════════════════════════════════════════════════════╗
 ║                                                               ║
-║                alireza  ·  front-end developer                ║
+║         alireza mohammadzadeh  ·  front-end developer         ║
 ║                                                               ║
 ╚═══════════════════════════════════════════════════════════════╝
 ```
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=58A6FF&width=435&lines=Alireza;Front-end+Developer;Reusable+UI+components;Readability+first;Mobile-first)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=58A6FF&width=435&lines=Front-end+Developer;Reusable+UI+components;Readability+first;Mobile-first)
 
 * * *
 
@@ -16,7 +16,6 @@
 engineer = {
     "name":     "Alireza Mohammadzadeh",
     "role":     "Front-end Developer",
-    "location":"Mashhad, Iran",
     "languages":["JavaScript", "PHP"],
     "speaks":   ["fa_IR", "en_US"],
     "contact":  "https://t.me/alireza_clc",
