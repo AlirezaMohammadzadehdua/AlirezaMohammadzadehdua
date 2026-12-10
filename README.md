@@ -3,7 +3,7 @@
 <pre>
 ╔══════════════════════════════════════════════════════╗
 ║                                                      ║
-║        alireza mohammadzadeh · web-developer          ║
+║        alireza mohammadzadeh · web-developer         ║
 ║                                                      ║
 ╚══════════════════════════════════════════════════════╝
 </pre>
